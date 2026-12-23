@@ -4,15 +4,11 @@
 눌러서 말하기만 지원하는 게임이나, 눌러서 말하기를 사용하고 싶지만 매번 수동으로 누르기 귀찮은 경우 사용할 수 있습니다.
 또한 키보드나 마우스 소리는 걸러내고 사람 목소리에만 반응하도록 설정할 수 있습니다(입력 음성에 필터링이 되진 않습니다).
 
-## 실행
+## 다운로드
 
-[Rust](https://rustup.rs)를 설치한 뒤 빌드합니다.
+[최신 릴리스](https://github.com/paraguayrussianblue/Dont-Push-to-Talk/releases/latest)에서 `dont-push-to-talk.exe`를 받아 실행합니다. 설치는 필요 없습니다.
 
-```
-cargo build --release
-```
-
-`target/release/dont-push-to-talk.exe` 파일 하나만 있으면 다른 PC에서도 실행됩니다.
+"Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 코드 서명이 없어서 나오는 경고입니다.
 
 ## 사용법
 
@@ -54,6 +50,16 @@ cargo build --release
 | `src/keys/` | 운영체제별 키 입력 (`windows.rs`, `macos.rs`) |
 | `src/calibrate.rs` | 자동 감도 계산 |
 | `src/app.rs` | 화면 |
+
+## 직접 빌드하기
+
+[Rust](https://rustup.rs)를 설치한 뒤 빌드합니다.
+
+```
+cargo build --release
+```
+
+`target/release/dont-push-to-talk.exe`가 만들어집니다. 이 파일 하나만 있으면 다른 PC에서도 실행됩니다.
 
 ## 테스트
 
